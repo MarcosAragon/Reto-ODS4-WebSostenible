@@ -27,22 +27,19 @@
 
 
 
-
 &nbsp;       Solución:
 
 
 
-&nbsp;               Nuestra web intenta deshacerse de este problema. Cuando los alumnos ponen reseñas públicas pero anónimas sobre los profesores, 
+&nbsp;		Nuestra web intenta deshacerse de este problema. Los alumnos: 
+
+&nbsp;		ponen reseñas públicas sobre los profesores,
+		 
+&nbsp;		quejas anónimas por centro sobre el personal / compañeros,
+
+&nbsp;		un registro de peticiones para mejorar el estado del centro,
 
 &nbsp;		se denuncian estas situaciones de la forma más segura posible, intentando que no se tomen represalias contra nadie.
-
-
-
-
-
-
-
-
 
 
 
