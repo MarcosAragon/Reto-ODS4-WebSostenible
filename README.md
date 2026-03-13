@@ -1,49 +1,37 @@
-# Reto-ODS4-WebSostenible
+# 🎓 Reto ODS4 – Web Sostenible
 
+---
 
+## 📌 Problema
 
+> Los profesores son humanos y, por ello, pueden cometer errores o realizar mal su trabajo.  
+> A la hora de evaluar, son los alumnos quienes ven reflejado en sus notas y resultados el trabajo pobre de algunos profesores al enseñar.
+>
+> Debido a la posición de autoridad de los docentes, es casi imposible hacerles frente.  
+> Aunque no sea solo un alumno, sino toda una clase o incluso todo un curso, en la gran mayoría de los casos los profesores se salen con la suya.
+>
+> En situaciones de negligencia en los métodos de enseñanza, nadie se siente capaz de actuar o denunciar la situación.
+>
+> Esto no ocurre únicamente al explicar o enseñar asignaturas, sino también en otros ámbitos.  
+> Cuando un alumno o alumna sufre **acoso por parte de sus compañeros**, los profesores —quienes deberían actuar como intermediarios— en ocasiones llegan a ser partícipes indirectos:
+>
+> - Ignorando la situación  
+> - No detectándola  
+> - O actuando como si no se dieran cuenta
 
+---
 
-&nbsp;       Problema:
+## 💡 Solución
 
+> Nuestra web intenta dar respuesta a este problema proporcionando un espacio seguro para los estudiantes.
 
+Los alumnos podrán:
 
-&nbsp;               Los profesores, son humanos y por ello pueden llevar a cabo mal su trabajo.
+- 📝 **Publicar reseñas públicas sobre los profesores**
+- 🕵️ **Enviar quejas anónimas sobre el personal o compañeros del centro**
+- 📋 **Registrar peticiones para mejorar el estado del centro educativo**
+- ⚖️ **Denunciar situaciones problemáticas de forma segura**, intentando evitar represalias contra quienes reportan los hechos
 
-&nbsp;               A la hora de evaluar son los alumnos los que ven reflejado en sus notas y resultados el trabajo pobre de algunos profesores a la hora de enseñar.
+---
 
-&nbsp;               Por la posición de estos es casi imposible hacerles frente. Aunque no solo sea un alumno y sea toda una clase, incluso todo un curso, los profesores se salen con la suya
-
-&nbsp;               en la gran mayoría de casos.
-
-&nbsp;               En casos de negligencia en los métodos de los profesores, nadie se ve capaz de hacer nada.
-
-&nbsp;               Esto no solo ocurre a la hora de explicar y enseñar asignaturas, sino en más ámbitos. Cuando un alumno o alumna sufre de acoso por parte de sus compañeros, los profesores
-
-&nbsp;               que son los que deberían de hacer de intermediarios en estos casos, llegan incluso a ser participes en algunos casos sin darse cuenta, o haciendo como si no se dieran cuenta.
-
-
-
-
-
-
-&nbsp;       Solución:
-
-
-
-&nbsp;		Nuestra web intenta deshacerse de este problema. Los alumnos: 
-
-&nbsp;		ponen reseñas públicas sobre los profesores,
-		 
-&nbsp;		quejas anónimas por centro sobre el personal / compañeros,
-
-&nbsp;		un registro de peticiones para mejorar el estado del centro,
-
-&nbsp;		se denuncian estas situaciones de la forma más segura posible, intentando que no se tomen represalias contra nadie.
-
-
-
-
-
-
-
+El objetivo es **dar voz a los estudiantes** y mejorar el entorno educativo mediante la transparencia y la participación.
