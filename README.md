@@ -35,3 +35,14 @@ Los alumnos podrán:
 ---
 
 El objetivo es **dar voz a los estudiantes** y mejorar el entorno educativo mediante la transparencia y la participación.
+
+
+
+## 3. Prototipo de Interfaz (Frontend)
+*(Responsable: Alumno C)*
+A continuación se muestra el *wireframe* de la pantalla principal de 
+nuestra
+aplicación web, diseñada para verse en un navegador de escritorio:
+Estan todas las capturas de pantalla en la rama
+**Breve explicación de la interfaz:** Es una interfaz simple que engloba 
+todas las funcionalidades propuestas por los compañeros de manera simple.
